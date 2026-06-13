@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Ankka">
+  <defs>
+    <clipPath id="round"><rect x="0" y="0" width="320" height="320" rx="28"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <!-- tausta -->
+    <rect width="320" height="320" fill="#f3f6f8"/>
+    <circle cx="60" cy="56" r="34" fill="#fff7d6" opacity="0.8"/>
+    <!-- lampi -->
+    <rect x="0" y="214" width="320" height="106" fill="#37c2d6"/>
+    <path d="M0 214 q40 -16 80 0 t80 0 t80 0 t80 0 V230 H0 Z" fill="#37c2d6" opacity="0.6"/>
+    <ellipse cx="160" cy="246" rx="120" ry="20" fill="#ffffff" opacity="0.15"/>
+    <!-- heijastus -->
+    <ellipse cx="170" cy="262" rx="92" ry="22" fill="#000" opacity="0.05"/>
+
+    <!-- vartalo -->
+    <ellipse cx="170" cy="214" rx="96" ry="62" fill="#ffffff"/>
+    <!-- pyrstö -->
+    <path d="M82 200 q-34 -14 -44 -2 q22 18 50 12 Z" fill="#ffffff"/>
+    <!-- siipi -->
+    <path d="M120 196 q56 -16 100 14 q-46 36 -100 8 Z" fill="#e6e6e6"/>
+    <path d="M150 206 q34 -6 60 10" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.5"/>
+
+    <!-- kaula & pää -->
+    <path d="M214 196 q8 -56 8 -70 q22 -16 44 4 q14 50 -10 74 Z" fill="#ffffff"/>
+    <circle cx="218" cy="128" r="42" fill="#ffffff"/>
+    <!-- nokka -->
+    <path d="M252 126 q56 2 56 22 q-26 22 -56 8 Z" fill="#ff8a3d"/>
+    <path d="M252 138 q26 6 50 2" fill="none" stroke="#00000022" stroke-width="2"/>
+    <!-- poski -->
+    <circle cx="206" cy="142" r="9" fill="#ff9eb3" opacity="0.5"/>
+    <!-- silmä -->
+    <circle cx="224" cy="116" r="9" fill="#fff"/>
+    <circle cx="226" cy="117" r="5.4" fill="#0b3c49"/>
+    <circle cx="228" cy="115" r="1.8" fill="#fff"/>
+
+  <g>
+    <ellipse cx="205" cy="96" rx="62" ry="16" fill="#ffcf6b"/>
+    <path d="M170 96 q35 -46 70 0 Z" fill="#ffe39a"/>
+    <ellipse cx="205" cy="96" rx="62" ry="16" fill="none" stroke="#e0a93f" stroke-width="2"/>
+    <path d="M170 92 q35 14 70 0" fill="none" stroke="#ff7a8a" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  </g>
+  <rect x="1.5" y="1.5" width="317" height="317" rx="28" fill="none" stroke="#0b3c49" stroke-width="3" opacity="0.12"/>
+</svg>

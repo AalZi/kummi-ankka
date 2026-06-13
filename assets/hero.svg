@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-label="Ankkoja thaimaalaisella lammella" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cdf0f6"/>
+      <stop offset="1" stop-color="#fdf3d6"/>
+    </linearGradient>
+    <linearGradient id="pond" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3fc1d4"/>
+      <stop offset="1" stop-color="#1f7a8c"/>
+    </linearGradient>
+    <!-- ankan symboli -->
+    <g id="duck" transform="translate(-90 -70)">
+      <ellipse cx="90" cy="92" rx="78" ry="48" fill="#ffd23f"/>
+      <path d="M22 86 q-26 -10 -34 0 q18 14 40 8 Z" fill="#ffd23f"/>
+      <path d="M58 80 q44 -12 80 12 q-36 28 -80 6 Z" fill="#f4b400"/>
+      <path d="M132 84 q6 -44 6 -54 q18 -12 36 4 q10 38 -8 58 Z" fill="#ffd23f"/>
+      <circle cx="138" cy="40" r="34" fill="#ffd23f"/>
+      <path d="M166 38 q46 2 46 18 q-22 18 -46 6 Z" fill="#ff7a00"/>
+      <circle cx="128" cy="52" r="7" fill="#ff9eb3" opacity="0.5"/>
+      <circle cx="144" cy="30" r="7.4" fill="#fff"/>
+      <circle cx="146" cy="31" r="4.3" fill="#0b3c49"/>
+    </g>
+  </defs>
+  <rect width="900" height="520" fill="url(#sky)"/>
+  <!-- aurinko -->
+  <circle cx="730" cy="120" r="70" fill="#ffd23f" opacity="0.85"/>
+  <circle cx="730" cy="120" r="92" fill="#ffd23f" opacity="0.18"/>
+  <!-- palmu -->
+  <g transform="translate(120 120)">
+    <path d="M28 40 q-6 160 2 250" fill="none" stroke="#9a6b3f" stroke-width="14" stroke-linecap="round"/>
+    <g fill="#3f9e57">
+      <path d="M30 42 q-70 -22 -110 6 q60 -2 110 22 Z"/>
+      <path d="M30 42 q70 -22 110 6 q-60 -2 -110 22 Z"/>
+      <path d="M30 42 q-30 -64 -78 -78 q34 50 60 96 Z"/>
+      <path d="M30 42 q30 -64 78 -78 q-34 50 -60 96 Z"/>
+    </g>
+    <circle cx="20" cy="58" r="8" fill="#8a5a33"/>
+    <circle cx="40" cy="56" r="8" fill="#8a5a33"/>
+    <circle cx="30" cy="72" r="8" fill="#8a5a33"/>
+  </g>
+  <!-- ranta -->
+  <path d="M0 360 q150 -40 300 -10 t300 -6 300 -18 V520 H0 Z" fill="#f6e2b3"/>
+  <!-- lampi -->
+  <path d="M0 400 q160 -34 320 -8 t320 -2 260 -12 V520 H0 Z" fill="url(#pond)"/>
+  <g stroke="#ffffff" stroke-opacity="0.35" stroke-width="3" fill="none">
+    <path d="M120 452 q40 -10 80 0"/>
+    <path d="M520 470 q40 -10 80 0"/>
+    <path d="M700 440 q40 -10 80 0"/>
+  </g>
+  <!-- ankkaperhe -->
+  <g transform="translate(360 350)">
+    <use href="#duck"/>
+  </g>
+  <g transform="translate(520 386) scale(0.62)">
+    <use href="#duck"/>
+  </g>
+  <g transform="translate(300 410) scale(0.5)">
+    <use href="#duck"/>
+  </g>
+</svg>

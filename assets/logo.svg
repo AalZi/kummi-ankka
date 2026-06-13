@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Kummiankka-logo">
+  <circle cx="32" cy="32" r="30" fill="#1f7a8c"/>
+  <circle cx="32" cy="32" r="30" fill="none" stroke="#0b3c49" stroke-width="2"/>
+  <!-- water -->
+  <path d="M2 40 q8 4 16 0 t16 0 t16 0 t16 0 V62 H2 Z" fill="#2fb6c9" opacity="0.55"/>
+  <!-- duck body -->
+  <ellipse cx="30" cy="38" rx="17" ry="11" fill="#ffd23f"/>
+  <!-- wing -->
+  <path d="M22 36 q9 -2 16 3 q-7 6 -16 1 Z" fill="#f4b400"/>
+  <!-- head -->
+  <circle cx="44" cy="27" r="9" fill="#ffd23f"/>
+  <!-- beak -->
+  <path d="M51 26 q9 1 9 4 q-4 4 -9 2 Z" fill="#ff7a00"/>
+  <!-- eye -->
+  <circle cx="46" cy="25" r="2.1" fill="#0b3c49"/>
+  <circle cx="46.8" cy="24.3" r="0.7" fill="#fff"/>
+</svg>
