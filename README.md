@@ -5,7 +5,7 @@ hemmotella sitä paremmalla ruoalla, kuplavedellä, lampiviihteellä ja
 räpylähieronnalla.
 
 Sivusto on staattinen (HTML + CSS + vanilla JS) eikä vaadi mitään
-buildausta tai palvelinta – kaikki kuvat ovat paikallisia SVG-kuvituksia,
+buildausta tai palvelinta – kaikki kuvat ovat paikallisia tiedostoja,
 joten sivu toimii myös ilman verkkoyhteyttä.
 
 ## Sivut
@@ -27,12 +27,13 @@ joten sivu toimii myös ilman verkkoyhteyttä.
 
 ## Ankkojen kuvat
 
-Kuvat ovat käsintehtyjä SVG-kuvituksia kansiossa `assets/`. Ne luodaan
-skriptillä:
+Ankkojen valokuvamaiset kuvat (`assets/photos/*.webp`) on generoitu
+paikallisella tekoälyllä (ComfyUI + Z-Image Turbo) ja pakattu WebP-muotoon:
+ankkakortit 640×640, etusivun hero 1200×686 ja palvelusivun banneri 1440×600.
 
-```bash
-python3 assets/gen_ducks.py
-```
+Logo (`assets/logo.svg`) ja vanhat SVG-kuvitukset (`assets/duck-*.svg`,
+`assets/hero.svg`, generoitu skriptillä `assets/gen_ducks.py`) ovat yhä
+kansiossa `assets/`, mutta sivut käyttävät nyt valokuvia.
 
 ## Käyttö
 
