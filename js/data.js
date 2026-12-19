@@ -4,7 +4,8 @@ const DUCKS = [
   {
     id: "onni",
     name: "Onni",
-    img: "assets/duck-onni.svg",
+    img: "assets/photos/onni.webp",
+    alt: "Kullanruskea ankka aurinkolasit päässä seisoo riisipellon reunalla",
     tagline: "Lammen viileä kundi",
     age: "2-vuotias",
     home: "Chiang Main riisipellot",
@@ -15,7 +16,8 @@ const DUCKS = [
   {
     id: "pulla",
     name: "Pulla",
-    img: "assets/duck-pulla.svg",
+    img: "assets/photos/pulla.webp",
+    alt: "Lumivalkoinen pekinginankka olkihatussa hiekkarannalla, taustalla pitkähäntävene",
     tagline: "Pörröinen prinsessa",
     age: "1-vuotias",
     home: "Phuketin rantakylä",
@@ -26,7 +28,8 @@ const DUCKS = [
   {
     id: "tapio",
     name: "Tapio",
-    img: "assets/duck-tapio.svg",
+    img: "assets/photos/tapio.webp",
+    alt: "Ruskea ankka vihreä lehti päänsä päällä kahlaa sademetsän purossa",
     tagline: "Viidakon vaeltaja",
     age: "3-vuotias",
     home: "Khao Sokin sademetsä",
@@ -37,7 +40,8 @@ const DUCKS = [
   {
     id: "roosa",
     name: "Roosa",
-    img: "assets/duck-roosa.svg",
+    img: "assets/photos/roosa.webp",
+    alt: "Pieni vaalea ankka pinkkien orkideoiden ja bougainvillean keskellä",
     tagline: "Kukkaketojen kuningatar",
     age: "2-vuotias",
     home: "Pai-laakson puutarhat",
@@ -48,7 +52,8 @@ const DUCKS = [
   {
     id: "veikko",
     name: "Veikko",
-    img: "assets/duck-veikko.svg",
+    img: "assets/photos/veikko.webp",
+    alt: "Siniharmaa ankka sukellusmaski päässä kelluu turkoosissa meressä kalkkikivikallioiden edessä",
     tagline: "Snorklaava sukeltaja",
     age: "4-vuotias",
     home: "Krabin lahti",
@@ -59,7 +64,8 @@ const DUCKS = [
   {
     id: "aurora",
     name: "Aurora",
-    img: "assets/duck-aurora.svg",
+    img: "assets/photos/aurora.webp",
+    alt: "Vihreäpäinen sinisorsakoiras pieni kultainen kruunu päässä kanavalla Bangkokissa",
     tagline: "Lammen majesteetti",
     age: "5-vuotias",
     home: "Bangkokin kanaalit",

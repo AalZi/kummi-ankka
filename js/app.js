@@ -193,7 +193,7 @@
     const list = limit ? DUCKS.slice(0, limit) : DUCKS;
     host.innerHTML = list.map(d => `
       <article class="card">
-        <div class="thumb"><img src="${d.img}" alt="Ankka ${d.name}" loading="lazy" width="320" height="320"></div>
+        <div class="thumb"><img src="${d.img}" alt="${d.alt || "Ankka " + d.name}" loading="lazy" width="640" height="640"></div>
         <div class="card-body">
           <span class="tag">${d.tagline}</span>
           <h3>${d.name}</h3>
