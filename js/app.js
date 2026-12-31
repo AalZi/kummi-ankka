@@ -99,7 +99,7 @@
         if (!item) return "";
         const media = item.img
           ? `<img src="${item.img}" alt="">`
-          : `<div class="line" style="font-size:1.8rem;width:52px;height:52px;display:grid;place-items:center;background:#eafaff;border-radius:12px">${item.icon || "🦆"}</div>`;
+          : `<div class="line" style="font-size:1.8rem;width:52px;height:52px;display:grid;place-items:center;background:var(--tint);border-radius:12px">${item.icon || "🦆"}</div>`;
         return `<div class="line">
           ${media}
           <div class="info"><strong>${item.name}</strong><small>${EUR(item.price)} / kpl</small></div>
@@ -135,7 +135,7 @@
     const li = ([k, q]) => {
       const it = CATALOG[k];
       return `<div class="line">
-        ${it.img ? `<img src="${it.img}" alt="">` : `<div style="font-size:1.6rem;width:52px;height:52px;display:grid;place-items:center;background:#eafaff;border-radius:12px">${it.icon}</div>`}
+        ${it.img ? `<img src="${it.img}" alt="">` : `<div style="font-size:1.6rem;width:52px;height:52px;display:grid;place-items:center;background:var(--tint);border-radius:12px">${it.icon}</div>`}
         <div class="info"><strong>${it.name}</strong><small>${q} × ${EUR(it.price)}</small></div>
         <div class="price">${EUR(it.price * q)}</div>
       </div>`;
